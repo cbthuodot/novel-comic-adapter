@@ -2,6 +2,8 @@
 
 小说漫画改编技能：把小说章节整理成可追踪、可复查、可继续扩展的漫画制作资产。
 
+中文说明请看 [README.zh-CN.md](README.zh-CN.md)。
+
 This repository contains a ChatGPT/Codex skill for turning novel chapters into structured comic or manga production assets: story bibles, character bibles, scene bibles, asset plans, storyboard scripts, panel prompts, mock panels, composed pages, and export folders.
 
 ## What It Does
@@ -34,14 +36,27 @@ Install or import the inner `novel-comic-adapter/` folder as the skill.
 
 ## Install
 
-For Codex, copy the inner skill folder into your skills directory:
+### Recommended: Download The Skill Zip
+
+Open the [latest release](https://github.com/cbthuodot/novel-comic-adapter/releases/latest), download `novel-comic-adapter-skill.zip` from **Assets**, then import that zip into ChatGPT Skills or unzip it into your Codex skills directory.
+
+For Codex:
+
+```bash
+unzip novel-comic-adapter-skill.zip
+cp -R novel-comic-adapter ~/.codex/skills/
+```
+
+### From Source
+
+You can also clone this repository and copy the inner skill folder:
 
 ```bash
 git clone https://github.com/cbthuodot/novel-comic-adapter.git
 cp -R novel-comic-adapter/novel-comic-adapter ~/.codex/skills/
 ```
 
-For ChatGPT Skills, import or upload the inner `novel-comic-adapter/` folder, or a zip made from that folder, in the Skills interface available to your account.
+For ChatGPT Skills, import or upload the release zip, the inner `novel-comic-adapter/` folder, or a zip made from that folder in the Skills interface available to your account.
 
 ## Quick Mock Preview
 
