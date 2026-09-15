@@ -1,8 +1,0 @@
-.DS_Store
-.venv/
-__pycache__/
-*.py[cod]
-projects/
-dist/
-build/
-*.egg-info/
